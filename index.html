@@ -560,24 +560,38 @@
     if (e.key === 'Escape') closeAboutModal();
   });
 
-  // Thống kê lượt truy cập (CounterAPI - đếm 1 lần mỗi phiên để tránh F5 spam)
+  // Thống kê lượt truy cập (Abacus API hỗ trợ CORS đầy đủ + dự phòng hits.sh SVG không bị CORS)
   (async function loadVisitCount() {
     const el = document.getElementById('visitCount');
     if (!el) return;
-    const key = 'utk_visit_counted_v1';
+    const pill = el.closest('.metric-pill');
+    const key = 'utk_visit_counted_v2';
     const counted = sessionStorage.getItem(key);
     const endpoint = counted
-      ? 'https://api.counterapi.dev/v1/thonguyeen-ubuntu-toolkit/visits'
-      : 'https://api.counterapi.dev/v1/thonguyeen-ubuntu-toolkit/visits/up';
+      ? 'https://abacus.jasoncameron.dev/get/thonguyeen.github.io/ubuntu-toolkit'
+      : 'https://abacus.jasoncameron.dev/hit/thonguyeen.github.io/ubuntu-toolkit';
     try {
       const res = await fetch(endpoint, { cache: 'no-store' });
-      if (!res.ok) return;
-      const data = await res.json();
-      if (typeof data.count === 'number') {
-        el.textContent = data.count.toLocaleString('vi-VN');
-        if (!counted) sessionStorage.setItem(key, '1');
+      if (res.ok) {
+        const data = await res.json();
+        if (typeof data.value === 'number') {
+          el.textContent = data.value.toLocaleString('vi-VN');
+          if (!counted) sessionStorage.setItem(key, '1');
+          return;
+        }
       }
     } catch (_) {}
+
+    // Dự phòng bằng badge ảnh hits.sh nếu API JSON bị tường lửa/AdBlock chặn
+    if (pill) {
+      const img = document.createElement('img');
+      img.src = 'https://hits.sh/thonguyeen.github.io/ubuntu-toolkit.svg?label=Truy%20c%E1%BA%ADp&color=007a3d&labelColor=64748b';
+      img.alt = 'Lượt truy cập';
+      img.style.height = '22px';
+      img.style.borderRadius = '999px';
+      img.style.display = 'block';
+      pill.replaceWith(img);
+    }
   })();
 
   // Thống kê lượt tải thực tế trực tiếp từ GitHub Releases API
