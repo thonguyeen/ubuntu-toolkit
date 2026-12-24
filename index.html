@@ -292,7 +292,7 @@
       <a class="hide-sm" href="#features">Tính năng</a>
       <a class="hide-sm" href="#presets">Bộ Preset</a>
       <a class="hide-sm" href="#install">Cài đặt</a>
-      <a class="btn btn-primary btn-sm" href="#install">Bắt đầu ngay</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải v1.0.0</a>
     </nav>
   </div>
 </header>
@@ -307,8 +307,8 @@
           Cài đặt nhanh 46 ứng dụng, tự động áp dụng giao diện Windows 11 1:1, cấu hình bộ gõ tiếng Việt <strong>IBus Bamboo (US layout)</strong> và quản lý máy in — đóng gói gọn trong <strong>1 file cài đặt duy nhất</strong> cho cả <code>amd64</code> &amp; <code>arm64</code>.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#install">Xem lệnh cài nhanh</a>
-          <a class="btn btn-outline" href="#features">Khám phá tính năng</a>
+          <a class="btn btn-primary" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải bản cài đặt (v1.0.0)</a>
+          <a class="btn btn-outline" href="#install">Xem lệnh cài nhanh</a>
         </div>
         <div class="hero-meta">
           <span>Ubuntu 24.04 / 26.04</span>
@@ -418,10 +418,10 @@
 
     <div class="cmd-box">
       <div class="cmd-label">
-        <span>Cài từ file zip tải về từ GitHub Actions (đặt trong ~/Downloads)</span>
+        <span>Cài trực tiếp 1 lệnh từ GitHub Release (không cần tải tay)</span>
         <button class="copy-btn" onclick="copyCmd('cmd1', this)">Sao chép</button>
       </div>
-      <code id="cmd1">cd ~/Downloads &amp;&amp; unzip -o ubuntu-toolkit-universal-run.zip &amp;&amp; chmod +x ubuntu-toolkit-*-universal.run &amp;&amp; ./ubuntu-toolkit-*-universal.run</code>
+      <code id="cmd1">curl -fSL -o /tmp/ubuntu-toolkit.run https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run &amp;&amp; chmod +x /tmp/ubuntu-toolkit.run &amp;&amp; /tmp/ubuntu-toolkit.run</code>
     </div>
 
     <div class="cmd-box">
