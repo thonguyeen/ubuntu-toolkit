@@ -226,6 +226,22 @@
   .foot-inner {
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
   }
+  .foot-metrics {
+    display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px;
+    margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line);
+  }
+  .metric-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--bg); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 12px; font-size: 12.5px; color: var(--muted); font-weight: 600;
+  }
+  .metric-pill strong {
+    color: var(--ink); font-variant-numeric: tabular-nums;
+  }
+  .metric-pill.dl {
+    background: var(--green-light); border-color: var(--green-border); color: var(--green-dark);
+  }
+  .metric-pill.dl strong { color: var(--green-dark); }
 
   @media (max-width: 900px) {
     .hero-grid, .grid-3, .steps { grid-template-columns: 1fr; }
@@ -461,10 +477,16 @@
 </section>
 
 <footer>
-  <div class="container foot-inner">
-    <div><strong>Ubuntu Toolkit v1.0.0</strong> • Công cụ nội bộ IT</div>
-    <div>Maintainer: <strong>Tho Nguyen</strong> • <a href="mailto:tho.nguyeen@gmail.com">tho.nguyeen@gmail.com</a></div>
-    <div>Platform: Rust • egui Native Linux GUI</div>
+  <div class="container">
+    <div class="foot-inner">
+      <div><strong>Ubuntu Toolkit v1.0.0</strong> • Công cụ nội bộ IT</div>
+      <div>Maintainer: <strong>Tho Nguyen</strong> • <a href="mailto:tho.nguyeen@gmail.com">tho.nguyeen@gmail.com</a></div>
+      <div>Platform: Rust • egui Native Linux GUI</div>
+    </div>
+    <div class="foot-metrics" aria-label="Thống kê truy cập và lượt tải">
+      <span class="metric-pill" title="Tổng số lượt truy cập trang">👁 Truy cập: <strong id="visitCount">—</strong></span>
+      <span class="metric-pill dl" title="Tổng số lượt tải bản cài đặt từ GitHub Releases">⬇ Lượt tải: <strong id="downloadCount">—</strong></span>
+    </div>
   </div>
 </footer>
 
@@ -536,6 +558,62 @@
   }
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeAboutModal();
+  });
+
+  // Thống kê lượt truy cập (CounterAPI - đếm 1 lần mỗi phiên để tránh F5 spam)
+  (async function loadVisitCount() {
+    const el = document.getElementById('visitCount');
+    if (!el) return;
+    const key = 'utk_visit_counted_v1';
+    const counted = sessionStorage.getItem(key);
+    const endpoint = counted
+      ? 'https://api.counterapi.dev/v1/thonguyeen-ubuntu-toolkit/visits'
+      : 'https://api.counterapi.dev/v1/thonguyeen-ubuntu-toolkit/visits/up';
+    try {
+      const res = await fetch(endpoint, { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (typeof data.count === 'number') {
+        el.textContent = data.count.toLocaleString('vi-VN');
+        if (!counted) sessionStorage.setItem(key, '1');
+      }
+    } catch (_) {}
+  })();
+
+  // Thống kê lượt tải thực tế trực tiếp từ GitHub Releases API
+  (async function loadDownloadCount() {
+    const el = document.getElementById('downloadCount');
+    if (!el) return;
+    try {
+      const res = await fetch('https://api.github.com/repos/thonguyeen/ubuntu-toolkit/releases', {
+        headers: { 'Accept': 'application/vnd.github+json' }
+      });
+      if (!res.ok) return;
+      const releases = await res.json();
+      if (!Array.isArray(releases)) return;
+      let total = 0;
+      for (const rel of releases) {
+        if (Array.isArray(rel.assets)) {
+          for (const asset of rel.assets) {
+            total += Number(asset.download_count || 0);
+          }
+        }
+      }
+      el.dataset.count = String(total);
+      el.textContent = total.toLocaleString('vi-VN');
+    } catch (_) {}
+  })();
+
+  // Tăng hiển thị lượt tải ngay khi người dùng bấm nút tải trên trang
+  document.querySelectorAll('a[download]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const el = document.getElementById('downloadCount');
+      if (el && el.dataset.count !== undefined) {
+        const next = Number(el.dataset.count) + 1;
+        el.dataset.count = String(next);
+        el.textContent = next.toLocaleString('vi-VN');
+      }
+    });
   });
 
 </script>
