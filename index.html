@@ -274,6 +274,397 @@
   }
   .gh-star-btn:hover .gh-star-count { background: #FEF3C7; color: #92400E; }
 
+
+
+  /* Hero Auto-Slide Tool Showcase */
+  .mock-slides {
+    position: relative; min-height: 274px; background: #FFFFFF; overflow: hidden;
+  }
+  .mock-slide {
+    display: none; animation: slideFade .35s ease;
+  }
+  .mock-slide.active { display: block; }
+  @keyframes slideFade {
+    from { opacity: 0; transform: translateX(8px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .mock-slide-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 8px 14px; background: #F8FAFC; border-top: 1px solid var(--line);
+    font-size: 11.5px; color: var(--muted); font-weight: 700;
+  }
+  .mock-slide-caption {
+    display: flex; align-items: center; gap: 6px; color: var(--ink);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .mock-slide-tag {
+    background: var(--green-light); color: var(--green-dark);
+    border: 1px solid var(--green-border); border-radius: 6px;
+    padding: 1px 6px; font-size: 10.5px; font-weight: 800; flex-shrink: 0;
+  }
+  .mock-nav {
+    display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
+  }
+  .mock-arrow {
+    width: 22px; height: 22px; border-radius: 6px; border: 1px solid var(--line);
+    background: #FFFFFF; color: var(--ink); font-size: 13px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: all .15s; padding: 0; line-height: 1;
+  }
+  .mock-arrow:hover { border-color: var(--green); color: var(--green); background: var(--green-light); }
+  .mock-dots-nav {
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .mock-dot {
+    width: 7px; height: 7px; border-radius: 99px; border: 0; padding: 0;
+    background: #CBD5E1; cursor: pointer; transition: all .2s;
+  }
+  .mock-dot.active { width: 18px; background: var(--green); }
+  .mock-progress {
+    height: 2.5px; background: #E2E8F0; width: 100%; overflow: hidden;
+  }
+  .mock-progress-fill {
+    height: 100%; width: 0%; background: var(--green);
+    transition: width .1s linear;
+  }
+  .pill-red { background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; }
+  .pill-blue { background: #E0F2FE; color: #0369A1; border: 1px solid #BAE6FD; }
+  .mock-preset-bar {
+    display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px;
+  }
+  .mock-pchip {
+    font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+    background: #F1F5F9; color: #475569; border: 1px solid #E2E8F0;
+  }
+  .mock-pchip.on { background: var(--green); color: #fff; border-color: var(--green); }
+
+
+  /* Dedicated Full-Width Tool Showcase Carousel */
+  .showcase-wrap {
+    max-width: 980px; margin: 0 auto;
+  }
+  .showcase-frame {
+    background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 16px;
+    overflow: hidden; box-shadow: 0 22px 54px rgba(15, 23, 42, 0.11);
+    position: relative;
+  }
+  .sc-titlebar {
+    height: 38px; background: #F1F5F9; border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 16px; font-size: 12.5px; font-weight: 700; color: #334155;
+  }
+  .sc-stage {
+    position: relative; min-height: 410px; background: #F8FAFC;
+  }
+  .sc-slide {
+    display: none; padding: 18px 20px; animation: slideFade .35s ease;
+  }
+  .sc-slide.active { display: block; }
+
+  /* Realistic Full App Header inside Showcase */
+  .app-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: #FFFFFF; border: 1px solid var(--line); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 12px;
+  }
+  .app-top-left { display: flex; align-items: center; gap: 10px; }
+  .app-top-logo {
+    width: 28px; height: 28px; border-radius: 7px; background: #0F172A;
+    color: #2DD4BF; display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 14px;
+  }
+  .app-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .app-tab {
+    padding: 5px 12px; border-radius: 8px; font-size: 12px; font-weight: 700;
+    background: #F1F5F9; color: #475569;
+  }
+  .app-tab.on { background: var(--green); color: #FFFFFF; }
+
+  .app-split {
+    display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px;
+  }
+  .app-cards-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+  }
+  .app-item {
+    background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px;
+    padding: 9px 11px; display: flex; flex-direction: column; gap: 4px;
+  }
+  .app-item.inst { background: #ECFDF5; border-color: #86EFAC; }
+  .app-item.sel { background: #F0FDF4; border-color: #22C55E; box-shadow: 0 0 0 1px #22C55E inset; }
+  .app-item-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    font-size: 12.5px; font-weight: 700; color: var(--ink);
+  }
+  .app-item-sub { font-size: 11px; color: var(--muted); }
+  .app-term {
+    background: #0B1220; color: #E2E8F0; border-radius: 12px; padding: 14px 16px;
+    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.8px;
+    line-height: 1.65; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .app-term-foot {
+    margin-top: 12px; padding-top: 10px; border-top: 1px solid #1E293B;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    font-family: Inter, sans-serif;
+  }
+  .app-btn-green {
+    background: var(--green); color: #fff; border-radius: 8px;
+    padding: 6px 12px; font-size: 12px; font-weight: 700;
+  }
+
+  /* Overlay Prev/Next arrows on showcase */
+  .sc-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 6;
+    width: 38px; height: 38px; border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92); border: 1px solid #CBD5E1;
+    color: var(--ink); font-size: 20px; font-weight: 800; cursor: pointer;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: all .15s;
+  }
+  .sc-arrow:hover { background: var(--green); color: #fff; border-color: var(--green); }
+  .sc-arrow.prev { left: 10px; }
+  .sc-arrow.next { right: 10px; }
+
+  .sc-prog { height: 3px; background: #E2E8F0; width: 100%; }
+  .sc-prog-fill { height: 100%; width: 0%; background: var(--green); transition: width .1s linear; }
+
+  /* Bottom thumbnail switcher */
+  .sc-thumbs {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  .sc-thumb {
+    text-align: left; background: #FFFFFF; border: 1.5px solid var(--line);
+    border-radius: 12px; padding: 10px 12px; cursor: pointer;
+    transition: all .15s; font-family: inherit;
+  }
+  .sc-thumb:hover { border-color: #86EFAC; transform: translateY(-1px); }
+  .sc-thumb.active {
+    border-color: var(--green); background: var(--green-light);
+    box-shadow: 0 6px 16px rgba(0, 122, 61, 0.10);
+  }
+  .sc-thumb-num {
+    font-size: 10.5px; font-weight: 800; color: var(--green-dark);
+    text-transform: uppercase; letter-spacing: .04em; margin-bottom: 2px;
+  }
+  .sc-thumb-title { font-size: 13px; font-weight: 800; color: var(--ink); margin-bottom: 2px; }
+  .sc-thumb-desc { font-size: 11.5px; color: var(--muted); line-height: 1.35; }
+
+  @media (max-width: 900px) {
+    .app-split { grid-template-columns: 1fr; }
+    .app-cards-grid { grid-template-columns: 1fr; }
+    .sc-thumbs { grid-template-columns: repeat(2, 1fr); }
+    .sc-arrow { display: none; }
+  }
+
+  /* Interactive Before/After Desktop Comparison */
+  .compare-wrap {
+    max-width: 960px; margin: 0 auto;
+  }
+  .compare-controls {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+    gap: 8px; margin-bottom: 16px;
+  }
+  .cmp-btn {
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line);
+    background: #fff; color: var(--muted); font-size: 13px; font-weight: 700;
+    cursor: pointer; transition: all .15s;
+  }
+  .cmp-btn:hover { border-color: var(--green); color: var(--green-dark); }
+  .cmp-btn.active { background: var(--green); border-color: var(--green); color: #fff; }
+
+  .cmp-stage {
+    position: relative; width: 100%; aspect-ratio: 16 / 9.4; min-height: 360px;
+    border-radius: 16px; overflow: hidden;
+    border: 1px solid #CBD5E1;
+    box-shadow: 0 22px 54px rgba(15, 23, 42, 0.14);
+    user-select: none; touch-action: none; background: #0F172A;
+  }
+  .cmp-layer {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+  }
+  .cmp-after {
+    clip-path: inset(0 0 0 var(--split, 50%));
+  }
+  .cmp-badge {
+    position: absolute; top: 14px; z-index: 6;
+    padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 800;
+    backdrop-filter: blur(10px); letter-spacing: 0.01em; pointer-events: none;
+  }
+  .cmp-badge.before {
+    left: 14px; background: rgba(48, 10, 36, 0.78); color: #FDE68A;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .cmp-badge.after {
+    right: 14px; background: rgba(0, 122, 61, 0.88); color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+  }
+
+  /* Slider divider & handle */
+  .cmp-divider {
+    position: absolute; top: 0; bottom: 0; left: var(--split, 50%);
+    width: 3px; background: #FFFFFF; z-index: 10; transform: translateX(-50%);
+    box-shadow: 0 0 18px rgba(15, 23, 42, 0.45); pointer-events: none;
+  }
+  .cmp-handle {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 44px; height: 44px; border-radius: 50%;
+    background: #FFFFFF; color: var(--green-dark);
+    border: 2px solid var(--green);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.28);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 900; letter-spacing: -1px;
+  }
+  .cmp-range {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    margin: 0; opacity: 0; cursor: ew-resize; z-index: 12;
+  }
+
+  /* ---- BEFORE: Ubuntu Default GNOME (Yaru) ---- */
+  .ubu-desktop {
+    width: 100%; height: 100%; position: relative;
+    background:
+      radial-gradient(circle at 72% 38%, rgba(233, 84, 32, 0.82) 0%, transparent 48%),
+      radial-gradient(circle at 24% 72%, rgba(119, 33, 111, 0.92) 0%, transparent 55%),
+      linear-gradient(135deg, #2C001E 0%, #5E2750 48%, #77216F 74%, #E95420 100%);
+    font-family: Inter, system-ui, sans-serif; color: #fff;
+  }
+  .ubu-topbar {
+    position: absolute; top: 0; left: 0; right: 0; height: 28px;
+    background: rgba(18, 18, 20, 0.88);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 12px; font-size: 11px; font-weight: 600; color: #E2E8F0;
+  }
+  .ubu-dock {
+    position: absolute; top: 28px; left: 0; bottom: 0; width: 48px;
+    background: rgba(18, 18, 20, 0.72);
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    padding: 12px 0;
+  }
+  .ubu-ico {
+    width: 30px; height: 30px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 800; color: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  }
+  .ubu-empty-hint {
+    position: absolute; top: 52%; left: 32%; transform: translate(-50%, -50%);
+    background: rgba(18, 18, 20, 0.62); border: 1px solid rgba(255,255,255,0.16);
+    backdrop-filter: blur(8px); border-radius: 12px; padding: 14px 16px;
+    width: 245px; font-size: 12px; color: #E2E8F0; line-height: 1.5;
+  }
+  .ubu-empty-hint b { color: #FDBA74; display: block; margin-bottom: 4px; font-size: 12.5px; }
+
+  /* ---- AFTER: Ubuntu Toolkit (Windows 11 1:1) ---- */
+  .win-desktop {
+    width: 100%; height: 100%; position: relative;
+    background:
+      radial-gradient(ellipse at 54% 46%, rgba(56, 189, 248, 0.72) 0%, transparent 45%),
+      radial-gradient(ellipse at 42% 54%, rgba(37, 99, 235, 0.85) 0%, transparent 50%),
+      radial-gradient(ellipse at 64% 62%, rgba(99, 102, 241, 0.58) 0%, transparent 46%),
+      linear-gradient(150deg, #DBEAFE 0%, #93C5FD 38%, #60A5FA 72%, #3B82F6 100%);
+    font-family: Inter, system-ui, sans-serif; color: #0F172A;
+  }
+  /* Win11 Bloom Ribbon Accent */
+  .win-bloom {
+    position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+  }
+  .win-bloom::before {
+    content: ""; position: absolute; width: 420px; height: 260px;
+    top: 22%; left: 36%; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.65) 0%, rgba(14,165,233,0.45) 45%, transparent 72%);
+    filter: blur(22px); transform: rotate(-18deg);
+  }
+  .win-shortcuts {
+    position: absolute; top: 52px; left: 20px;
+    display: grid; grid-template-columns: repeat(2, 68px); gap: 12px 6px;
+  }
+  .win-sc {
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    text-align: center; font-size: 10px; font-weight: 600; color: #FFFFFF;
+    text-shadow: 0 1px 3px rgba(15, 23, 42, 0.75);
+  }
+  .win-sc-ico {
+    width: 34px; height: 34px; border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 800; color: #fff;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.22);
+  }
+  /* Fluent ArcMenu Preview Card */
+  .win-start {
+    position: absolute; bottom: 52px; left: 56%; transform: translateX(-50%);
+    width: 280px; background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 12px; padding: 12px 14px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.22);
+  }
+  .win-start-search {
+    background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 999px;
+    padding: 5px 10px; font-size: 10.5px; color: #64748B; margin-bottom: 10px;
+  }
+  .win-start-title {
+    font-size: 10px; font-weight: 800; color: #475569; margin-bottom: 8px;
+    display: flex; justify-content: space-between;
+  }
+  .win-start-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
+  }
+  .win-start-app {
+    display: flex; flex-direction: column; align-items: center; gap: 3px;
+    font-size: 9.5px; font-weight: 600; color: #1E293B;
+  }
+  .win-start-app i {
+    width: 26px; height: 26px; border-radius: 7px; font-style: normal;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 12px; font-weight: 800;
+  }
+  /* Win11 Bottom Taskbar */
+  .win-taskbar {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 42px;
+    background: rgba(243, 248, 255, 0.86); backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(255, 255, 255, 0.8);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px;
+  }
+  .win-tb-center {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 7px;
+  }
+  .win-tb-ico {
+    width: 28px; height: 28px; border-radius: 7px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; color: #fff;
+    position: relative;
+  }
+  .win-tb-ico.active::after {
+    content: ""; position: absolute; bottom: -4px; width: 12px; height: 3px;
+    border-radius: 99px; background: #0284C7;
+  }
+  .win-tb-tray {
+    margin-left: auto; display: flex; align-items: center; gap: 10px;
+    font-size: 10.5px; font-weight: 700; color: #0F172A;
+  }
+  .win-vi-badge {
+    background: #007A3D; color: #fff; padding: 2px 6px; border-radius: 5px;
+    font-size: 10px; font-weight: 800;
+  }
+
+  .cmp-highlights {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px;
+  }
+  .cmp-hi {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; font-size: 12.5px; color: var(--muted);
+  }
+  .cmp-hi strong { display: block; color: var(--ink); font-size: 13.5px; margin-bottom: 3px; }
+
+  @media (max-width: 900px) {
+    .cmp-stage { aspect-ratio: 16 / 11; min-height: 280px; }
+    .cmp-highlights { grid-template-columns: repeat(2, 1fr); }
+    .win-start { display: none; }
+    .ubu-empty-hint { width: 190px; font-size: 11px; }
+  }
+
   @media (max-width: 900px) {
     .hero-grid, .grid-3, .steps { grid-template-columns: 1fr; }
     .stats { grid-template-columns: repeat(2, 1fr); }
@@ -333,9 +724,10 @@
     <div class="brand">
       <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit Logo" />
       <span>Ubuntu Toolkit</span>
-      <button type="button" class="ver-badge" onclick="openAboutModal()" title="Bấm để xem thông tin phiên bản">v1.0.0</button>
+      <button type="button" class="ver-badge" data-ver-text onclick="openAboutModal()" title="Bấm để xem thông tin phiên bản">v1.0.0</button>
     </div>
     <nav class="nav-links">
+      <a class="hide-sm" href="#compare">Giao diện</a>
       <a class="hide-sm" href="#features">Tính năng</a>
       <a class="hide-sm" href="#presets">Bộ Preset</a>
       <a class="hide-sm" href="#install">Cài đặt</a>
@@ -345,7 +737,7 @@
         <span>Star</span>
         <span id="navStarCount" class="gh-star-count" style="display:none;">0</span>
       </a>
-      <a class="btn btn-primary btn-sm" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải v1.0.0</a>
+      <a class="btn btn-primary btn-sm" data-dl-link data-dl-label="⬇ Tải {ver}" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải v1.0.0</a>
     </nav>
   </div>
 </header>
@@ -360,7 +752,7 @@
           Cài đặt nhanh 46 ứng dụng, tự động áp dụng giao diện Windows 11 1:1, cấu hình bộ gõ tiếng Việt <strong>IBus Bamboo (US layout)</strong> và quản lý máy in — đóng gói gọn trong <strong>1 file cài đặt duy nhất</strong> cho cả <code>amd64</code> &amp; <code>arm64</code>.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải bản cài đặt (v1.0.0)</a>
+          <a class="btn btn-primary" data-dl-link data-dl-label="⬇ Tải bản cài đặt ({ver})" href="https://github.com/thonguyeen/ubuntu-toolkit/releases/download/v1.0.0/ubuntu-toolkit-1.0.0-universal.run" download>⬇ Tải bản cài đặt (v1.0.0)</a>
           <a class="btn btn-outline" href="#install">Xem lệnh cài nhanh</a>
         </div>
         <div class="hero-meta">
@@ -371,28 +763,122 @@
         </div>
       </div>
 
-      <div class="mock-win" aria-label="Minh họa giao diện Ubuntu Toolkit">
+      <div id="heroMockWin" class="mock-win" aria-label="Slide minh họa giao diện Ubuntu Toolkit">
         <div class="mock-bar">
           <div class="mock-dots"><i></i><i></i><i></i></div>
-          <span>Ubuntu Toolkit v1.0.0 - Internal IT Tool</span>
-          <span></span>
+          <span>Ubuntu Toolkit <span data-ver-text>v1.0.0</span> - Internal IT Tool</span>
+          <span id="mockSlideCounter" style="font-size:11px;color:#64748B;">1/4</span>
         </div>
-        <div class="mock-body">
-          <div class="mock-left">
-            <div class="mock-card inst"><span>Google Chrome</span><span class="pill pill-ok">Đã cài</span></div>
-            <div class="mock-card inst"><span>IBus Bamboo</span><span class="pill pill-ok">Đã cài</span></div>
-            <div class="mock-card sel"><span>ONLYOFFICE</span><span class="pill pill-wait">Đã chọn</span></div>
-            <div class="mock-card sel"><span>Extension Manager (Win11)</span></div>
-            <div class="mock-card"><span>PdfCraft</span><span class="pill pill-gray">Chưa cài</span></div>
+
+        <div class="mock-slides">
+          <!-- Slide 1: Cài 46 ứng dụng & Bộ Preset -->
+          <div class="mock-slide active" data-tag="1/4" data-caption="Kho 46 ứng dụng &amp; Bộ Preset 1 chạm">
+            <div class="mock-body">
+              <div class="mock-left">
+                <div class="mock-preset-bar">
+                  <span class="mock-pchip on">Cơ bản (10)</span>
+                  <span class="mock-pchip">Văn phòng</span>
+                  <span class="mock-pchip">Dev</span>
+                  <span class="mock-pchip">Đồ họa</span>
+                </div>
+                <div class="mock-card inst"><span>Google Chrome</span><span class="pill pill-ok">Đã cài</span></div>
+                <div class="mock-card inst"><span>IBus Bamboo</span><span class="pill pill-ok">Đã cài</span></div>
+                <div class="mock-card sel"><span>ONLYOFFICE</span><span class="pill pill-wait">Đã chọn</span></div>
+                <div class="mock-card"><span>PdfCraft (Rust)</span><span class="pill pill-gray">Chưa cài</span></div>
+              </div>
+              <div class="mock-right">
+                <div class="t-blue">=== Đang chạy Preset Cơ bản ===</div>
+                <div>$ dpkg-query -W google-chrome</div>
+                <div class="t-green">[OK] Đã tạo shortcut Desktop</div>
+                <div class="t-green">[OK] Đã ghim lên Taskbar</div>
+                <div class="t-green">[OK] IBus: Bamboo::Us (VI)</div>
+                <div class="t-amber">[NEXT] Extension Manager (Win11)</div>
+                <div class="t-blue">[INFO] Hoàn tất 10/10 ứng dụng!</div>
+              </div>
+            </div>
           </div>
-          <div class="mock-right">
-            <div class="t-blue">=== Cài đặt hoàn tất ===</div>
-            <div>$ dpkg-query -W google-chrome</div>
-            <div class="t-green">[OK] Đã tạo shortcut Desktop</div>
-            <div class="t-green">[OK] Đã ghim lên Taskbar</div>
-            <div class="t-green">[OK] IBus: Bamboo::Us</div>
-            <div class="t-amber">[STEP] User Themes → Dash → ArcMenu</div>
-            <div class="t-blue">[INFO] Sẵn sàng đăng xuất!</div>
+
+          <!-- Slide 2: Giao diện Windows 11 1:1 -->
+          <div class="mock-slide" data-tag="2/4" data-caption="Tự động áp dụng Windows 11 1:1">
+            <div class="mock-body">
+              <div class="mock-left">
+                <div class="mock-card inst"><span>User Themes</span><span class="pill pill-ok">Bước 1</span></div>
+                <div class="mock-card inst"><span>Dash to Panel</span><span class="pill pill-ok">Bước 2</span></div>
+                <div class="mock-card inst"><span>ArcMenu (Win11)</span><span class="pill pill-ok">Bước 3</span></div>
+                <div class="mock-card sel"><span>Fluent-round-Light</span><span class="pill pill-blue">Theme</span></div>
+                <div class="mock-card sel"><span>Win11 Icon + Wallpaper</span><span class="pill pill-blue">Nhúng sẵn</span></div>
+              </div>
+              <div class="mock-right">
+                <div class="t-blue">=== Áp dụng Win11 1:1 ===</div>
+                <div class="t-green">[OK] Tắt Ubuntu Dock mặc định</div>
+                <div class="t-green">[OK] Bật User Themes thành công</div>
+                <div class="t-green">[OK] Cài Dash to Panel + ArcMenu</div>
+                <div class="t-green">[OK] Nạp theme Fluent &amp; Icon Win11</div>
+                <div class="t-amber">[PROMPT] Mời đăng xuất để áp dụng</div>
+                <div class="t-blue">[SAFE] Gỡ sẽ trả về Yaru nguyên bản</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Máy in & Công cụ Reset hệ thống -->
+          <div class="mock-slide" data-tag="3/4" data-caption="9 công cụ Máy in &amp; Khắc phục sự cố">
+            <div class="mock-body">
+              <div class="mock-left">
+                <div class="mock-card inst"><span>Canon LBP6230dn</span><span class="pill pill-ok">UFRII LT</span></div>
+                <div class="mock-card sel"><span>HP / Brother CUPS</span><span class="pill pill-wait">Sẵn sàng</span></div>
+                <div class="mock-card"><span>Reset Mạng &amp; DNS</span><span class="pill pill-blue">1 chạm</span></div>
+                <div class="mock-card"><span>Sửa lỗi dpkg / APT</span><span class="pill pill-blue">1 chạm</span></div>
+                <div class="mock-card"><span>Dọn rác &amp; Cache</span><span class="pill pill-blue">1 chạm</span></div>
+              </div>
+              <div class="mock-right">
+                <div class="t-blue">=== Cài Driver Canon LBP ===</div>
+                <div>$ wget linux-UFRIILT-drv-v510.tar.gz</div>
+                <div class="t-green">[OK] Giải nén &amp; cài gói .deb</div>
+                <div class="t-green">[OK] Khởi động lại dịch vụ CUPS</div>
+                <div class="t-green">[OK] Sẵn sàng in qua mạng LAN</div>
+                <div class="t-blue">[TIP] Mở CUPS tại localhost:631</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4: Gỡ cài đặt sạch & Kiểm tra trạng thái thực -->
+          <div class="mock-slide" data-tag="4/4" data-caption="Gỡ cài đặt sạch &amp; Dọn shortcut tự động">
+            <div class="mock-body">
+              <div class="mock-left">
+                <div class="mock-card inst"><span>Google Chrome</span><span class="pill pill-red">Gỡ</span></div>
+                <div class="mock-card inst"><span>ONLYOFFICE</span><span class="pill pill-red">Gỡ</span></div>
+                <div class="mock-card inst"><span>ArtCraft Launcher</span><span class="pill pill-red">Gỡ</span></div>
+                <div class="mock-card"><span>Zalo Chat</span><span class="pill pill-gray">Đã gỡ</span></div>
+                <div class="mock-card"><span>RustDesk</span><span class="pill pill-gray">Đã gỡ</span></div>
+              </div>
+              <div class="mock-right">
+                <div class="t-blue">=== Gỡ cài đặt sạch ===</div>
+                <div>$ apt-get purge -y zalo-chat</div>
+                <div class="t-green">[OK] Đã gỡ gói &amp; xóa config</div>
+                <div class="t-green">[OK] Đã xóa shortcut ngoài Desktop</div>
+                <div class="t-green">[OK] Đã bỏ ghim khỏi Taskbar</div>
+                <div class="t-amber">[CHECK] dpkg-query: deinstall</div>
+                <div class="t-blue">[DONE] Trạng thái cập nhật tức thì</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock-progress"><div id="mockProgressFill" class="mock-progress-fill"></div></div>
+        <div class="mock-slide-bar">
+          <div class="mock-slide-caption">
+            <span id="mockSlideTag" class="mock-slide-tag">1/4</span>
+            <span id="mockSlideText">Kho 46 ứng dụng &amp; Bộ Preset 1 chạm</span>
+          </div>
+          <div class="mock-nav">
+            <button type="button" class="mock-arrow" onclick="stepHeroSlide(-1)" aria-label="Slide trước">‹</button>
+            <div class="mock-dots-nav">
+              <button type="button" class="mock-dot active" onclick="goHeroSlide(0)" aria-label="Slide 1"></button>
+              <button type="button" class="mock-dot" onclick="goHeroSlide(1)" aria-label="Slide 2"></button>
+              <button type="button" class="mock-dot" onclick="goHeroSlide(2)" aria-label="Slide 3"></button>
+              <button type="button" class="mock-dot" onclick="goHeroSlide(3)" aria-label="Slide 4"></button>
+            </div>
+            <button type="button" class="mock-arrow" onclick="stepHeroSlide(1)" aria-label="Slide tiếp">›</button>
           </div>
         </div>
       </div>
@@ -407,7 +893,396 @@
   </div>
 </section>
 
-<section id="features" class="block">
+
+<section id="compare" class="block alt">
+  <div class="container">
+    <div class="sec-head">
+      <h2>So sánh giao diện Trước &amp; Sau khi dùng Ubuntu Toolkit</h2>
+      <p>Kéo thanh trượt ở giữa để thấy sự lột xác từ Ubuntu mặc định sang giao diện Windows 11 1:1 quen thuộc chỉ sau 1 lần bấm.</p>
+    </div>
+
+    <div class="compare-wrap">
+      <div class="compare-controls">
+        <button type="button" class="cmp-btn" onclick="setCompareSplit(88, this)">Xem Trước (Ubuntu gốc)</button>
+        <button type="button" class="cmp-btn active" onclick="setCompareSplit(50, this)">So sánh 50 / 50</button>
+        <button type="button" class="cmp-btn" onclick="setCompareSplit(12, this)">Xem Sau (Windows 11 1:1)</button>
+      </div>
+
+      <div id="cmpStage" class="cmp-stage" style="--split: 50%;">
+        <!-- LAYER 1: BEFORE (Ubuntu Default GNOME Yaru) -->
+        <div class="cmp-layer cmp-before">
+          <div class="ubu-desktop">
+            <div class="ubu-topbar">
+              <span>Activities</span>
+              <span>Thu 24 Dec 11:30</span>
+              <span>en • 📶 🔊 ⏻</span>
+            </div>
+            <div class="ubu-dock">
+              <div class="ubu-ico" style="background:#EA580C;">🦊</div>
+              <div class="ubu-ico" style="background:#2563EB;">✉</div>
+              <div class="ubu-ico" style="background:#D97706;">📁</div>
+              <div class="ubu-ico" style="background:#E95420;">🛍</div>
+              <div class="ubu-ico" style="background:#475569;">❓</div>
+            </div>
+            <div class="ubu-empty-hint">
+              <b>Ubuntu 24.04 mặc định</b>
+              • Dock nằm dọc bên trái, khó quen tay<br/>
+              • Chưa có Chrome, ONLYOFFICE, Zalo<br/>
+              • Chưa cấu hình bộ gõ tiếng Việt<br/>
+              • Màn hình trống, chưa có shortcut
+            </div>
+          </div>
+          <span class="cmp-badge before">Trước: Ubuntu mặc định (Yaru)</span>
+        </div>
+
+        <!-- LAYER 2: AFTER (Ubuntu Toolkit Win11 1:1) -->
+        <div class="cmp-layer cmp-after">
+          <div class="win-desktop">
+            <div class="win-bloom"></div>
+            <div class="win-shortcuts">
+              <div class="win-sc"><div class="win-sc-ico" style="background:#FFFFFF;padding:2px;"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:32px;height:32px;display:block;filter:drop-shadow(0 2px 6px rgba(15,23,42,0.28));" /></div><span>Ubuntu Toolkit</span></div>
+              <div class="win-sc"><div class="win-sc-ico" style="background:#16A34A;">🌐</div><span>Chrome</span></div>
+              <div class="win-sc"><div class="win-sc-ico" style="background:#EA580C;">📄</div><span>ONLYOFFICE</span></div>
+              <div class="win-sc"><div class="win-sc-ico" style="background:#0284C7;">💬</div><span>Zalo Chat</span></div>
+              <div class="win-sc"><div class="win-sc-ico" style="background:#2563EB;">🖥</div><span>RustDesk</span></div>
+              <div class="win-sc"><div class="win-sc-ico" style="background:#7C3AED;">✂</div><span>Flameshot</span></div>
+            </div>
+
+            <div class="win-start">
+              <div class="win-start-search">🔍 Tìm ứng dụng, tệp, cài đặt...</div>
+              <div class="win-start-title"><span>Đã ghim (ArcMenu Win11)</span><span style="color:#007A3D;">Fluent Light</span></div>
+              <div class="win-start-grid">
+                <div class="win-start-app"><i style="background:#16A34A;">🌐</i><span>Chrome</span></div>
+                <div class="win-start-app"><i style="background:#EA580C;">📄</i><span>ONLYOFFICE</span></div>
+                <div class="win-start-app"><i style="background:#0284C7;">💬</i><span>Zalo</span></div>
+                <div class="win-start-app"><i style="background:#2563EB;">🖥</i><span>RustDesk</span></div>
+                <div class="win-start-app"><i style="background:#7C3AED;">✂</i><span>Flameshot</span></div>
+                <div class="win-start-app"><i style="background:#DC2626;">📕</i><span>PdfCraft</span></div>
+                <div class="win-start-app"><i style="background:#0D9488;">📐</i><span>CADCraft</span></div>
+                <div class="win-start-app"><i style="background:#FFFFFF;border:1px solid #E2E8F0;padding:2px;"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:24px;height:24px;display:block;" /></i><span>Toolkit</span></div>
+              </div>
+            </div>
+
+            <div class="win-taskbar">
+              <div class="win-tb-center">
+                <div class="win-tb-ico active" style="background:#0284C7;" title="ArcMenu Start">⊞</div>
+                <div class="win-tb-ico" style="background:#F59E0B;" title="Files">📁</div>
+                <div class="win-tb-ico active" style="background:#16A34A;" title="Google Chrome">🌐</div>
+                <div class="win-tb-ico" style="background:#EA580C;" title="ONLYOFFICE">📄</div>
+                <div class="win-tb-ico" style="background:#7C3AED;" title="Flameshot">✂</div>
+                <div class="win-tb-ico" style="background:#0284C7;" title="Zalo">💬</div>
+              </div>
+              <div class="win-tb-tray">
+                <span class="win-vi-badge" title="IBus Bamboo (US layout)">VI</span>
+                <span>📶 🔊</span>
+                <span style="text-align:right;line-height:1.15;">11:30<br/><span style="font-size:9px;color:#475569;">24/12/2026</span></span>
+              </div>
+            </div>
+          </div>
+          <span class="cmp-badge after">Sau: Ubuntu Toolkit (Windows 11 1:1)</span>
+        </div>
+
+        <div class="cmp-divider" aria-hidden="true">
+          <div class="cmp-handle">◀ ▶</div>
+        </div>
+        <input id="cmpRange" class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Kéo để so sánh giao diện trước và sau khi dùng Ubuntu Toolkit" />
+      </div>
+
+      <div class="cmp-highlights">
+        <div class="cmp-hi"><strong>Taskbar dưới đáy</strong>Gộp thanh trên + dock trái thành 1 thanh Taskbar chuẩn Windows 11.</div>
+        <div class="cmp-hi"><strong>Start Menu ArcMenu</strong>Bấm phím Windows mở menu ứng dụng quen thuộc, theme Fluent Light bo tròn.</div>
+        <div class="cmp-hi"><strong>Shortcut sẵn ngoài Desktop</strong>Tự đưa Chrome, ONLYOFFICE, Zalo, RustDesk, Flameshot ra màn hình chính.</div>
+        <div class="cmp-hi"><strong>Bộ gõ Tiếng Việt VI</strong>Cài sẵn IBus Bamboo (<code>Bamboo::Us</code>), bật là gõ được ngay không lỗi phím.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="showcase" class="block">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Khám phá giao diện thực tế của Ubuntu Toolkit</h2>
+      <p>Giao diện Rust Native mượt mà, trực quan theo từng nhóm chức năng — tự động trình chiếu hoặc bấm chọn màn hình bên dưới để xem chi tiết.</p>
+    </div>
+
+    <div id="toolShowcase" class="showcase-wrap">
+      <div class="showcase-frame">
+        <div class="sc-titlebar">
+          <div class="mock-dots"><i></i><i></i><i></i></div>
+          <span id="scWinTitle">Ubuntu Toolkit v1.0.0 — Kho 46 ứng dụng &amp; Bộ Preset</span>
+          <span id="scWinBadge" class="mock-slide-tag">Màn hình 1 / 4</span>
+        </div>
+
+        <div class="sc-stage">
+          <button type="button" class="sc-arrow prev" onclick="stepShowcase(-1)" aria-label="Màn hình trước">‹</button>
+          <button type="button" class="sc-arrow next" onclick="stepShowcase(1)" aria-label="Màn hình tiếp">›</button>
+
+          <!-- Screen 1: Kho 46 ứng dụng -->
+          <div class="sc-slide active" data-title="Ubuntu Toolkit v1.0.0 — Kho 46 ứng dụng &amp; Bộ Preset">
+            <div class="app-top">
+              <div class="app-top-left">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:28px;height:28px;border-radius:6px;display:block;" />
+                <div>
+                  <div style="font-weight:800;font-size:13.5px;">Ubuntu Toolkit <span class="ver-badge" data-ver-text style="font-size:10.5px;">v1.0.0</span></div>
+                  <div style="font-size:11px;color:#64748B;">Công cụ nội bộ IT • Tự nhận diện trạng thái gói thực tế</div>
+                </div>
+              </div>
+              <div class="app-tabs">
+                <span class="app-tab on">Phần mềm (46)</span>
+                <span class="app-tab">Máy in &amp; Reset (9)</span>
+              </div>
+            </div>
+
+            <div class="app-split">
+              <div>
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;">
+                  <div class="mock-preset-bar" style="margin-bottom:0;">
+                    <span class="mock-pchip on">★ Cơ bản (10)</span>
+                    <span class="mock-pchip">Văn phòng</span>
+                    <span class="mock-pchip">Dev</span>
+                    <span class="mock-pchip">Đồ họa</span>
+                  </div>
+                  <span style="font-size:11px;color:#64748B;background:#fff;border:1px solid #E2E8F0;border-radius:7px;padding:3px 9px;">🔍 Tìm trong 46 ứng dụng...</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:11.5px;font-weight:700;color:#334155;margin-bottom:7px;padding:0 2px;">
+                  <span>Hệ thống &amp; Văn phòng <span style="color:#007A3D;font-weight:800;">(4/6 đã chọn)</span></span>
+                  <span style="display:inline-flex;gap:5px;font-size:10.5px;">
+                    <span style="background:#ECFDF5;color:#007A3D;border:1px solid #A7F3D0;border-radius:6px;padding:1px 7px;">Chọn nhóm</span>
+                    <span style="background:#F1F5F9;color:#475569;border:1px solid #CBD5E1;border-radius:6px;padding:1px 7px;">Bỏ nhóm</span>
+                  </span>
+                </div>
+                <div class="app-cards-grid">
+                  <div class="app-item inst">
+                    <div class="app-item-head"><span>☑ Google Chrome</span><span style="display:inline-flex;gap:4px;"><span class="pill pill-ok">Đã cài</span><span class="pill pill-red">Gỡ</span></span></div>
+                    <div class="app-item-sub">Trình duyệt web • Tự tạo shortcut Desktop &amp; ghim Taskbar</div>
+                  </div>
+                  <div class="app-item inst">
+                    <div class="app-item-head"><span>☑ IBus Bamboo</span><span style="display:inline-flex;gap:4px;"><span class="pill pill-ok">Đã cài</span><span class="pill pill-red">Gỡ</span></span></div>
+                    <div class="app-item-sub">Bộ gõ tiếng Việt Bamboo::Us chuẩn bàn phím US</div>
+                  </div>
+                  <div class="app-item sel">
+                    <div class="app-item-head"><span>ONLYOFFICE</span><span class="pill pill-wait">Đã chọn</span></div>
+                    <div class="app-item-sub">Soạn thảo Word, Excel, PowerPoint tương thích cao</div>
+                  </div>
+                  <div class="app-item sel">
+                    <div class="app-item-head"><span>Extension Manager</span><span class="pill pill-blue">Win11 1:1</span></div>
+                    <div class="app-item-sub">Tự xếp cuối hàng đợi &amp; áp dụng toàn bộ theme Win11</div>
+                  </div>
+                  <div class="app-item">
+                    <div class="app-item-head"><span>PdfCraft</span><span class="pill pill-gray">Chưa cài</span></div>
+                    <div class="app-item-sub">Đọc, ký số, ghép &amp; OCR PDF viết bằng Rust</div>
+                  </div>
+                  <div class="app-item">
+                    <div class="app-item-head"><span>ArtCraft Launcher</span><span class="pill pill-gray">Chưa cài</span></div>
+                    <div class="app-item-sub">Trình quản lý bộ công cụ sáng tạo, tự tạo shortcut</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-term">
+                <div>
+                  <div class="t-blue">=== Nhật ký cài đặt thời gian thực ===</div>
+                  <div>[1/10] Đang kiểm tra dpkg-query -W google-chrome...</div>
+                  <div class="t-green">[OK] Google Chrome đã cài → tạo shortcut Desktop</div>
+                  <div class="t-green">[OK] Đã ghim Chrome, ONLYOFFICE, Flameshot lên Taskbar</div>
+                  <div class="t-green">[OK] Thiết lập IBus Bamboo (Bamboo::Us)</div>
+                  <div class="t-amber">[QUEUE] Đang cài ONLYOFFICE Desktop Editors...</div>
+                  <div class="t-blue">[NEXT] Extension Manager (Win11) sẽ chạy cuối cùng</div>
+                </div>
+                <div class="app-term-foot">
+                  <span style="font-size:11.5px;color:#94A3B8;">Đã chọn: <strong style="color:#fff;">2 ứng dụng</strong></span>
+                  <span class="app-btn-green">▶ Cài đặt đã chọn</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 2: Giao diện Windows 11 1:1 -->
+          <div class="sc-slide" data-title="Ubuntu Toolkit v1.0.0 — Cài đặt &amp; Khôi phục Windows 11 1:1">
+            <div class="app-top">
+              <div class="app-top-left">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:28px;height:28px;border-radius:6px;display:block;" />
+                <div>
+                  <div style="font-weight:800;font-size:13.5px;">Tự động hóa giao diện Windows 11 1:1</div>
+                  <div style="font-size:11px;color:#64748B;">Cài đúng thứ tự Extension • Nhúng sẵn hình nền • Gỡ sạch về Yaru</div>
+                </div>
+              </div>
+              <span class="pill pill-ok">Tự động 100%</span>
+            </div>
+
+            <div class="app-split">
+              <div class="app-cards-grid">
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>1. User Themes</span><span class="pill pill-ok">Bật đầu tiên</span></div>
+                  <div class="app-item-sub">Cho phép nạp shell theme Fluent-round-Light mượt mà</div>
+                </div>
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>2. Dash to Panel</span><span class="pill pill-ok">Đã bật</span></div>
+                  <div class="app-item-sub">Tắt Ubuntu Dock, gộp thanh Taskbar xuống dưới đáy</div>
+                </div>
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>3. ArcMenu</span><span class="pill pill-ok">Đã bật</span></div>
+                  <div class="app-item-sub">Start Menu kiểu Windows 11 căn giữa, gõ tìm cực nhanh</div>
+                </div>
+                <div class="app-item sel">
+                  <div class="app-item-head"><span>4. Fluent + Win11 Icon</span><span class="pill pill-blue">Đồng bộ</span></div>
+                  <div class="app-item-sub">Bộ icon Win11, bo góc cửa sổ &amp; hình nền nhúng sẵn</div>
+                </div>
+              </div>
+
+              <div class="app-term">
+                <div>
+                  <div class="t-blue">=== Quy trình áp dụng Win11 1:1 ===</div>
+                  <div class="t-green">[OK] Cài gnome-shell-extension-manager (APT)</div>
+                  <div class="t-green">[OK] Tải &amp; bật User Themes thành công</div>
+                  <div class="t-green">[OK] Tải &amp; bật Dash to Panel + ArcMenu</div>
+                  <div class="t-green">[OK] Áp dụng dconf &amp; hình nền nhúng sẵn</div>
+                  <div class="t-amber">[MODAL] Hoàn tất 100% hàng đợi!</div>
+                  <div class="t-blue">→ Hiển thị hộp thoại xác nhận Đăng xuất</div>
+                </div>
+                <div class="app-term-foot">
+                  <span style="font-size:11.5px;color:#94A3B8;">Khôi phục nguyên bản:</span>
+                  <span class="pill pill-red" style="padding:5px 10px;">Gỡ &amp; Trả về Yaru</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 3: Máy in & Khắc phục sự cố -->
+          <div class="sc-slide" data-title="Ubuntu Toolkit v1.0.0 — 9 công cụ Máy in &amp; Reset hệ thống">
+            <div class="app-top">
+              <div class="app-top-left">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:28px;height:28px;border-radius:6px;display:block;" />
+                <div>
+                  <div style="font-weight:800;font-size:13.5px;">Quản lý Máy in &amp; Xử lý sự cố nhanh</div>
+                  <div style="font-size:11px;color:#64748B;">Dành riêng cho IT vận hành máy trạm văn phòng</div>
+                </div>
+              </div>
+              <div class="app-tabs">
+                <span class="app-tab">Phần mềm (46)</span>
+                <span class="app-tab on">Máy in &amp; Reset (9)</span>
+              </div>
+            </div>
+
+            <div class="app-split">
+              <div class="app-cards-grid">
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>Canon LBP6230dn</span><span class="pill pill-ok">UFRII LT</span></div>
+                  <div class="app-item-sub">Tự tải &amp; cài driver chính hãng Canon V5.10 cho Linux</div>
+                </div>
+                <div class="app-item sel">
+                  <div class="app-item-head"><span>HP / Brother / CUPS</span><span class="pill pill-blue">Sẵn sàng</span></div>
+                  <div class="app-item-sub">Cài HPLIP, mở giao diện quản trị CUPS localhost:631</div>
+                </div>
+                <div class="app-item">
+                  <div class="app-item-head"><span>Reset Mạng &amp; DNS</span><span class="pill pill-wait">1 chạm</span></div>
+                  <div class="app-item-sub">Khởi động lại NetworkManager, xả cache DNS tức thì</div>
+                </div>
+                <div class="app-item">
+                  <div class="app-item-head"><span>Sửa lỗi dpkg / APT</span><span class="pill pill-wait">1 chạm</span></div>
+                  <div class="app-item-sub">Chạy dpkg --configure -a &amp; apt --fix-broken tự động</div>
+                </div>
+              </div>
+
+              <div class="app-term">
+                <div>
+                  <div class="t-blue">=== Cài Driver Canon LBP6230dn ===</div>
+                  <div>$ curl -fsSL .../linux-UFRIILT-drv-v510.tar.gz</div>
+                  <div class="t-green">[OK] Giải nén gói cài đặt 64-bit</div>
+                  <div class="t-green">[OK] Cài đặt cnrdrvcups-ufr2lt-uk</div>
+                  <div class="t-green">[OK] systemctl restart cups</div>
+                  <div class="t-blue">[DONE] Sẵn sàng thêm máy in mạng LAN!</div>
+                </div>
+                <div class="app-term-foot">
+                  <span style="font-size:11.5px;color:#94A3B8;">Trạng thái dịch vụ: <strong style="color:#4ADE80;">CUPS Active</strong></span>
+                  <span class="app-btn-green">Mở CUPS UI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 4: Gỡ cài đặt sạch & Quản lý shortcut -->
+          <div class="sc-slide" data-title="Ubuntu Toolkit v1.0.0 — Gỡ cài đặt sạch &amp; Dọn shortcut tự động">
+            <div class="app-top">
+              <div class="app-top-left">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCI+Cjx0aXRsZT5VYnVudHUgVG9vbGtpdDwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMGJjZDIiIGQ9Ik0yNDAgMTAgNDQ4IDEyMCAzNzAgMTYzIDI0MCA5NSAxMTAgMTYzIDMyIDEyMFoiLz4KPHBhdGggZmlsbD0iIzAwYmZhNiIgZD0iTTI0IDE0MyAyMzEgMjU2VjQ3MEwyNCAzNTZaIi8+CjxwYXRoIGZpbGw9IiMwOTFiMzYiIGQ9Ik0yNDkgMjU2IDQ1NiAxNDNWMzU2TDM4NiAzOTVWMzMxQTUxIDUxIDAgMCAwIDM5MyAyMzhWMjgzTDM3MCAyOTcgMzQ3IDI4M1YyMzhBNTEgNTEgMCAwIDAgMzU0IDMzMVY0MTNMMjQ5IDQ3MFoiLz4KPC9zdmc+Cg==" alt="Ubuntu Toolkit" style="width:28px;height:28px;border-radius:6px;display:block;" />
+                <div>
+                  <div style="font-weight:800;font-size:13.5px;">Gỡ cài đặt sạch — Không để lại rác cấu hình</div>
+                  <div style="font-size:11px;color:#64748B;">Kiểm tra trạng thái chính xác qua dpkg-query -W</div>
+                </div>
+              </div>
+              <span class="pill pill-red">Gỡ 1 chạm</span>
+            </div>
+
+            <div class="app-split">
+              <div class="app-cards-grid">
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>Google Chrome</span><span class="pill pill-red">Gỡ</span></div>
+                  <div class="app-item-sub">Gỡ gói APT + tự xóa shortcut Desktop &amp; bỏ ghim Taskbar</div>
+                </div>
+                <div class="app-item inst">
+                  <div class="app-item-head"><span>ONLYOFFICE</span><span class="pill pill-red">Gỡ</span></div>
+                  <div class="app-item-sub">Xóa sạch gói cài đặt và biểu tượng trên màn hình chính</div>
+                </div>
+                <div class="app-item">
+                  <div class="app-item-head"><span>Zalo Chat</span><span class="pill pill-gray">Đã gỡ</span></div>
+                  <div class="app-item-sub">Tự bỏ chọn checkbox và cập nhật nhãn "Đã gỡ"</div>
+                </div>
+                <div class="app-item">
+                  <div class="app-item-head"><span>RustDesk</span><span class="pill pill-gray">Đã gỡ</span></div>
+                  <div class="app-item-sub">Không báo nhầm "Đã cài" khi mở lại ứng dụng</div>
+                </div>
+              </div>
+
+              <div class="app-term">
+                <div>
+                  <div class="t-blue">=== Gỡ sạch Zalo Chat ===</div>
+                  <div>$ sudo apt-get purge -y zalo-chat-unofficial</div>
+                  <div class="t-green">[OK] Đã gỡ gói &amp; xóa file cấu hình</div>
+                  <div class="t-green">[OK] Đã xóa ~/Desktop/zalo.desktop</div>
+                  <div class="t-green">[OK] Đã cập nhật lại Taskbar favorite-apps</div>
+                  <div class="t-amber">[VERIFY] dpkg-query: not installed</div>
+                </div>
+                <div class="app-term-foot">
+                  <span style="font-size:11.5px;color:#94A3B8;">Kiểm tra lại: <strong style="color:#4ADE80;">Sạch 100%</strong></span>
+                  <span class="pill pill-gray">Đã gỡ</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sc-prog"><div id="scProgFill" class="sc-prog-fill"></div></div>
+      </div>
+
+      <div class="sc-thumbs">
+        <button type="button" class="sc-thumb active" onclick="goShowcase(0)">
+          <div class="sc-thumb-num">Màn hình 01</div>
+          <div class="sc-thumb-title">Kho 46 ứng dụng</div>
+          <div class="sc-thumb-desc">Chọn nhanh theo Preset &amp; xem log trực tiếp</div>
+        </button>
+        <button type="button" class="sc-thumb" onclick="goShowcase(1)">
+          <div class="sc-thumb-num">Màn hình 02</div>
+          <div class="sc-thumb-title">Windows 11 1:1</div>
+          <div class="sc-thumb-desc">User Themes → Dash → ArcMenu tự động</div>
+        </button>
+        <button type="button" class="sc-thumb" onclick="goShowcase(2)">
+          <div class="sc-thumb-num">Màn hình 03</div>
+          <div class="sc-thumb-title">Máy in &amp; Reset</div>
+          <div class="sc-thumb-desc">Driver Canon/HP, CUPS &amp; sửa lỗi APT</div>
+        </button>
+        <button type="button" class="sc-thumb" onclick="goShowcase(3)">
+          <div class="sc-thumb-num">Màn hình 04</div>
+          <div class="sc-thumb-title">Gỡ cài đặt sạch</div>
+          <div class="sc-thumb-desc">Tự xóa shortcut Desktop &amp; bỏ ghim Taskbar</div>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="block alt">
   <div class="container">
     <div class="sec-head">
       <h2>Tính năng nổi bật</h2>
@@ -466,7 +1341,7 @@
   <div class="container">
     <div class="sec-head">
       <h2>Cài đặt nhanh trên mọi máy Ubuntu</h2>
-      <p>Chỉ cần chép duy nhất file <code>ubuntu-toolkit-1.0.0-universal.run</code> sang máy đích — hỗ trợ cả chip Intel/AMD (<code>amd64</code>) và ARM64 (<code>arm64</code>).</p>
+      <p>Chỉ cần chép duy nhất file <code data-run-filename>ubuntu-toolkit-1.0.0-universal.run</code> sang máy đích — hỗ trợ cả chip Intel/AMD (<code>amd64</code>) và ARM64 (<code>arm64</code>).</p>
     </div>
 
     <div class="cmd-box">
@@ -515,7 +1390,7 @@
 
 <footer>
   <div class="container foot-inner">
-    <div><strong>Ubuntu Toolkit v1.0.0</strong> • Công cụ nội bộ IT</div>
+    <div><strong>Ubuntu Toolkit <span data-ver-text>v1.0.0</span></strong> • Công cụ nội bộ IT</div>
     <div>Platform: Rust • egui Native Linux GUI</div>
     <div class="foot-metrics" aria-label="Thống kê truy cập và lượt tải">
       <span class="metric-pill" title="Lượt truy cập" aria-label="Lượt truy cập">
@@ -594,6 +1469,98 @@
 
   showPreset('basic', document.querySelector('.tab-btn'));
 
+  // Hero Tool Showcase Auto-Slider (tự chuyển mỗi 4 giây, tạm dừng khi rê chuột)
+  const heroSlides = Array.from(document.querySelectorAll('#heroMockWin .mock-slide'));
+  const heroDots = Array.from(document.querySelectorAll('#heroMockWin .mock-dot'));
+  const heroWin = document.getElementById('heroMockWin');
+  const mockProgress = document.getElementById('mockProgressFill');
+  const mockTag = document.getElementById('mockSlideTag');
+  const mockText = document.getElementById('mockSlideText');
+  const mockCounter = document.getElementById('mockSlideCounter');
+  let heroIdx = 0;
+  let heroPaused = false;
+  let heroElapsed = 0;
+  const HERO_DURATION = 4200;
+
+  function renderHeroSlide(idx) {
+    if (!heroSlides.length) return;
+    heroIdx = (idx + heroSlides.length) % heroSlides.length;
+    heroSlides.forEach((s, i) => s.classList.toggle('active', i === heroIdx));
+    heroDots.forEach((d, i) => d.classList.toggle('active', i === heroIdx));
+    const cur = heroSlides[heroIdx];
+    if (mockTag) mockTag.textContent = cur.dataset.tag || `${heroIdx + 1}/${heroSlides.length}`;
+    if (mockCounter) mockCounter.textContent = cur.dataset.tag || `${heroIdx + 1}/${heroSlides.length}`;
+    if (mockText) mockText.textContent = cur.dataset.caption || '';
+    heroElapsed = 0;
+    if (mockProgress) mockProgress.style.width = '0%';
+  }
+  function goHeroSlide(idx) { renderHeroSlide(idx); }
+  function stepHeroSlide(delta) { renderHeroSlide(heroIdx + delta); }
+
+  if (heroWin && heroSlides.length > 1) {
+    heroWin.addEventListener('mouseenter', () => { heroPaused = true; });
+    heroWin.addEventListener('mouseleave', () => { heroPaused = false; });
+    setInterval(() => {
+      if (heroPaused) return;
+      heroElapsed += 100;
+      if (mockProgress) mockProgress.style.width = Math.min(100, (heroElapsed / HERO_DURATION) * 100) + '%';
+      if (heroElapsed >= HERO_DURATION) renderHeroSlide(heroIdx + 1);
+    }, 100);
+  }
+
+  // Dedicated Full-Width Tool Showcase Auto-Carousel (4.5s, pause on hover)
+  const scSlides = Array.from(document.querySelectorAll('#toolShowcase .sc-slide'));
+  const scThumbs = Array.from(document.querySelectorAll('#toolShowcase .sc-thumb'));
+  const scWrap = document.getElementById('toolShowcase');
+  const scTitle = document.getElementById('scWinTitle');
+  const scBadge = document.getElementById('scWinBadge');
+  const scProg = document.getElementById('scProgFill');
+  let scIdx = 0;
+  let scPaused = false;
+  let scElapsed = 0;
+  const SC_DURATION = 4500;
+
+  function renderShowcase(idx) {
+    if (!scSlides.length) return;
+    scIdx = (idx + scSlides.length) % scSlides.length;
+    scSlides.forEach((s, i) => s.classList.toggle('active', i === scIdx));
+    scThumbs.forEach((t, i) => t.classList.toggle('active', i === scIdx));
+    if (scTitle) scTitle.textContent = scSlides[scIdx].dataset.title || '';
+    if (scBadge) scBadge.textContent = `Màn hình ${scIdx + 1} / ${scSlides.length}`;
+    scElapsed = 0;
+    if (scProg) scProg.style.width = '0%';
+  }
+  function goShowcase(idx) { renderShowcase(idx); }
+  function stepShowcase(delta) { renderShowcase(scIdx + delta); }
+
+  if (scWrap && scSlides.length > 1) {
+    scWrap.addEventListener('mouseenter', () => { scPaused = true; });
+    scWrap.addEventListener('mouseleave', () => { scPaused = false; });
+    setInterval(() => {
+      if (scPaused) return;
+      scElapsed += 100;
+      if (scProg) scProg.style.width = Math.min(100, (scElapsed / SC_DURATION) * 100) + '%';
+      if (scElapsed >= SC_DURATION) renderShowcase(scIdx + 1);
+    }, 100);
+  }
+
+  // Interactive Before / After Desktop Comparison Slider
+  const cmpStage = document.getElementById('cmpStage');
+  const cmpRange = document.getElementById('cmpRange');
+  if (cmpStage && cmpRange) {
+    cmpRange.addEventListener('input', (e) => {
+      cmpStage.style.setProperty('--split', e.target.value + '%');
+      document.querySelectorAll('.cmp-btn').forEach(b => b.classList.remove('active'));
+    });
+  }
+  function setCompareSplit(pct, btn) {
+    if (!cmpStage || !cmpRange) return;
+    cmpStage.style.setProperty('--split', pct + '%');
+    cmpRange.value = pct;
+    document.querySelectorAll('.cmp-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+  }
+
   function openAboutModal() {
     document.getElementById('aboutModal').classList.remove('hidden');
   }
@@ -638,17 +1605,18 @@
     }
   })();
 
-  // Thống kê lượt tải thực tế trực tiếp từ GitHub Releases API
-  (async function loadDownloadCount() {
-    const el = document.getElementById('downloadCount');
-    if (!el) return;
+  // Tự động đồng bộ phiên bản mới nhất, link tải .run & tổng lượt tải từ GitHub Releases API
+  (async function loadReleasesAndSyncLatest() {
+    const dlEl = document.getElementById('downloadCount');
     try {
       const res = await fetch('https://api.github.com/repos/thonguyeen/ubuntu-toolkit/releases', {
         headers: { 'Accept': 'application/vnd.github+json' }
       });
       if (!res.ok) return;
       const releases = await res.json();
-      if (!Array.isArray(releases)) return;
+      if (!Array.isArray(releases) || !releases.length) return;
+
+      // 1) Cộng tổng lượt tải của toàn bộ các bản phát hành
       let total = 0;
       for (const rel of releases) {
         if (Array.isArray(rel.assets)) {
@@ -657,8 +1625,45 @@
           }
         }
       }
-      el.dataset.count = String(total);
-      el.textContent = total.toLocaleString('vi-VN');
+      if (dlEl) {
+        dlEl.dataset.count = String(total);
+        dlEl.textContent = total.toLocaleString('vi-VN');
+      }
+
+      // 2) Tự động cập nhật toàn bộ phiên bản & link tải theo Release mới nhất (v1.0.1, v1.1.0...)
+      const latest = releases.find(r => !r.draft && !r.prerelease) || releases[0];
+      if (!latest || !latest.tag_name) return;
+      const ver = latest.tag_name;
+      const runAsset = Array.isArray(latest.assets)
+        ? latest.assets.find(a => a.name && a.name.endsWith('.run'))
+        : null;
+      const dlUrl = runAsset ? runAsset.browser_download_url : null;
+      const runName = runAsset ? runAsset.name : `ubuntu-toolkit-${ver.replace(/^v/, '')}-universal.run`;
+
+      document.title = `Ubuntu Toolkit ${ver} — Công cụ nội bộ IT`;
+      document.querySelectorAll('[data-ver-text]').forEach(el => { el.textContent = ver; });
+      document.querySelectorAll('[data-run-filename]').forEach(el => { el.textContent = runName; });
+
+      // Cập nhật phiên bản trên tiêu đề các slide trong khu vực Showcase
+      document.querySelectorAll('#toolShowcase .sc-slide').forEach(s => {
+        if (s.dataset.title) s.dataset.title = s.dataset.title.replace(/v\d+\.\d+\.\d+/, ver);
+      });
+      const scTitleEl = document.getElementById('scWinTitle');
+      if (scTitleEl && scTitleEl.textContent) {
+        scTitleEl.textContent = scTitleEl.textContent.replace(/v\d+\.\d+\.\d+/, ver);
+      }
+
+      if (dlUrl) {
+        document.querySelectorAll('[data-dl-link]').forEach(a => {
+          a.href = dlUrl;
+          const tpl = a.getAttribute('data-dl-label');
+          if (tpl) a.textContent = tpl.replace('{ver}', ver);
+        });
+        const cmd1 = document.getElementById('cmd1');
+        if (cmd1) {
+          cmd1.textContent = `curl -fSL -o /tmp/ubuntu-toolkit.run ${dlUrl} && chmod +x /tmp/ubuntu-toolkit.run && /tmp/ubuntu-toolkit.run`;
+        }
+      }
     } catch (_) {}
   })();
 
@@ -704,7 +1709,7 @@
       <div>
         <div class="about-title-row">
           <span id="aboutTitle" class="about-title">Ubuntu Toolkit</span>
-          <span class="about-badge-solid">v1.0.0</span>
+          <span class="about-badge-solid" data-ver-text>v1.0.0</span>
         </div>
         <div class="about-org">Công cụ nội bộ IT</div>
       </div>
@@ -716,7 +1721,7 @@
       <div class="about-k">Email:</div>
       <div class="about-v"><a href="mailto:tho.nguyeen@gmail.com">tho.nguyeen@gmail.com</a></div>
       <div class="about-k">Version:</div>
-      <div class="about-v">v1.0.0 (Ubuntu 24.04 / 26.04)</div>
+      <div class="about-v"><span data-ver-text>v1.0.0</span> (Ubuntu 24.04 / 26.04)</div>
       <div class="about-k">Platform:</div>
       <div class="about-v">Rust • egui Native Linux GUI</div>
     </div>
